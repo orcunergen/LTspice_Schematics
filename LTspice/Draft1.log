@@ -1,0 +1,21 @@
+LTspice 26.0.1 for Windows
+Circuit: C:\Users\orcun\Documents\LTspice\Draft1.net
+Start Time: Mon Dec 29 17:39:31 2025
+solver = Normal
+Maximum thread count: 12
+tnom = 27
+temp = 27
+method = trap
+Direct Newton iteration succeeded in finding operating point.
+Total elapsed time: 0.023 seconds.
+
+Files loaded:
+C:\Users\orcun\Documents\LTspice\Draft1.net
+
+vr1: V(N1)=-8.14035087719
+vr2: V(N1,N2)=-2.87719303265
+vr3: V(N2)=-5.26315784454
+vr4: V(N2,N3)=1.19298267365
+vr5: V(N3)=-6.45614051819
+vi1: V(N1)=-8.14035087719
+vi2: V(N3)=-6.45614051819

@@ -1,0 +1,19 @@
+LTspice 26.0.1 for Windows
+Circuit: C:\Users\orcun\Documents\LTspice\Draft5.net
+Start Time: Mon Dec 29 16:53:29 2025
+solver = Normal
+Maximum thread count: 12
+tnom = 27
+temp = 27
+method = trap
+WARNING: Node a is floating.
+
+Direct Newton iteration succeeded in finding operating point.
+Total elapsed time: 0.022 seconds.
+
+Files loaded:
+C:\Users\orcun\Documents\LTspice\Draft5.net
+
+vrl: V(a,b)=0.927540242672
+irl: I(RL)=0.000927540299017
+prl: V(a,b)*I(RL)=0.000860330954038
